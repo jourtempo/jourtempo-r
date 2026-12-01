@@ -19,6 +19,11 @@ jobs:
         with:
           extra-packages: any::roxygen2, any::rcmdcheck
           needs: check
+      - uses: r-lib/actions/setup-tinytex@v2
+      - name: LaTeX packages and HTML Tidy
+        run: |
+          tlmgr install makeindex inconsolata
+          sudo apt-get install -y tidy
       - name: Document
         run: Rscript -e 'roxygen2::roxygenise()'
       - name: Build
