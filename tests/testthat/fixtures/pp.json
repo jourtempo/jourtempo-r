@@ -1,0 +1,72 @@
+{
+ "api": "v1",
+ "documentation": "https://jourtempo.fr/api/",
+ "attribution": "Source : RTE, signaux PP du mécanisme de capacité (Portail Services RTE) ; via Jour Tempo (https://jourtempo.fr/api/)",
+ "site": "tempo",
+ "source": "RTE, signaux PP du mécanisme de capacité (Portail Services RTE)",
+ "source_url": "https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/signaux-pp.html",
+ "api_url": "https://www.services-rte.com/api/public/signalsPp",
+ "collecte_le": "2026-12-01T00:01:48+01:00",
+ "maj_rte": "2026-11-30T19:00:02",
+ "perime_apres": "2099-01-01T00:00:00+01:00",
+ "en_saison": true,
+ "aujourdhui": {
+  "date": "2026-12-01",
+  "pp": false,
+  "code": "non-pp",
+  "libelle": "Pas de jour PP",
+  "detail": "RTE a publié « non PP » pour ce jour"
+ },
+ "demain": {
+  "date": "2026-12-02",
+  "pp": null,
+  "code": "attente",
+  "libelle": "Pas encore publié",
+  "detail": "RTE publie un jour PP dès l'avant-veille à midi ou au plus tard la veille à 9 h 30, sinon « non PP » la veille à 19 h"
+ },
+ "saison": {
+  "periode": "2026-2027",
+  "debut": "2026-11-01",
+  "fin": "2027-03-31",
+  "quota": 22,
+  "quota_nov_dec": 6,
+  "signales": 2,
+  "restants": 20,
+  "signales_nov_dec": 2,
+  "restants_nov_dec": 4,
+  "jours_pp": [
+   "2026-11-26",
+   "2026-11-30"
+  ],
+  "jours_possibles": 83,
+  "tranches": 31
+ },
+ "dernier_pp": {
+  "date": "2026-11-30",
+  "mecanisme": "jours PP"
+ },
+ "dernier_ancien": {
+  "date": "2026-03-26",
+  "type": "PP1 et PP2"
+ },
+ "legende": {
+  "pp": "Jour PP",
+  "non-pp": "Pas de jour PP",
+  "attente": "Pas encore publié",
+  "non-eligible": "Jamais PP (week-end ou férié)",
+  "hors-periode": "Hors période",
+  "inconnu": "Non publié"
+ },
+ "calendrier": {
+  "2026-11-01": "non-eligible",
+  "2026-11-02": "non-pp",
+  "2026-11-03": "non-pp",
+  "2026-11-04": "non-pp",
+  "2026-11-05": "non-pp",
+  "2026-11-06": "non-pp",
+  "2026-11-07": "non-eligible",
+  "2026-11-08": "non-eligible",
+  "2026-11-09": "non-pp",
+  "2026-11-10": "non-pp"
+ }
+}

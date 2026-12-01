@@ -1,0 +1,26 @@
+Package: jourtempo
+Type: Package
+Title: French 'Tempo', 'EJP' and Peak Day Electricity Tariff Data
+Version: 0.1.0
+Authors@R: c(
+    person("Gaspard", "Guillot", email = "contact@jourtempo.fr", role = c("aut", "cre")),
+    person("Jour Tempo", role = "cph"))
+Description: Client for the free, keyless API of Jour Tempo
+    <https://jourtempo.fr/api/>, which republishes French electricity tariff
+    calendars from their official sources: the colour of each day under EDF's
+    'Tempo' tariff as announced by RTE (blue, white or red, today, tomorrow and
+    every day since September 2014), 'EJP' peak days, the capacity mechanism
+    peak days ('PP'), the days left in the current season, and the history of
+    French regulated retail tariffs since 2013. Tables are returned as data
+    frames and answers are cached in memory until the API says they may change.
+License: MIT + file LICENSE
+URL: https://jourtempo.fr/api/, https://github.com/jourtempo/jourtempo-r
+BugReports: https://github.com/jourtempo/jourtempo-r/issues
+Depends: R (>= 4.0.0)
+Imports: jsonlite, utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-GB
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2

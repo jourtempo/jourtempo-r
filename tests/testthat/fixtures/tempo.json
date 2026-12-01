@@ -1,0 +1,62 @@
+{
+ "api": "v1",
+ "documentation": "https://jourtempo.fr/api/",
+ "attribution": "Source : RTE, API Tempo Like Supply Contract (data.rte-france.com) ; via Jour Tempo (https://jourtempo.fr/api/)",
+ "site": "tempo",
+ "source": "RTE, API Tempo Like Supply Contract (data.rte-france.com)",
+ "source_url": "https://data.rte-france.com/catalog/-/api/consumption/Tempo-Like-Supply-Contract/v1.1",
+ "collecte_le": "2026-12-01T00:01:42+01:00",
+ "perime_apres": "2099-01-01T00:00:00+01:00",
+ "aujourdhui": {
+  "date": "2026-12-01",
+  "code": "blanc",
+  "libelle": "Blanc"
+ },
+ "demain": {
+  "date": "2026-12-02",
+  "code": "inconnu",
+  "libelle": "Pas encore annoncée"
+ },
+ "saison": {
+  "periode": "2026-2027",
+  "debut": "2026-09-01",
+  "fin": "2027-08-31",
+  "jusqu_au": "2026-12-01",
+  "compteurs": {
+   "bleu": {
+    "quota": 300,
+    "tombes": 83,
+    "restants": 217
+   },
+   "blanc": {
+    "quota": 43,
+    "tombes": 7,
+    "restants": 36
+   },
+   "rouge": {
+    "quota": 22,
+    "tombes": 2,
+    "restants": 20
+   }
+  }
+ },
+ "legende": {
+  "bleu": "Bleu",
+  "blanc": "Blanc",
+  "rouge": "Rouge",
+  "inconnu": "Pas encore annoncée"
+ },
+ "calendrier": {
+  "2026-09-01": "bleu",
+  "2026-09-02": "bleu",
+  "2026-09-03": "bleu",
+  "2026-09-04": "bleu",
+  "2026-09-05": "bleu",
+  "2026-09-06": "bleu",
+  "2026-09-07": "bleu",
+  "2026-09-08": "bleu",
+  "2026-09-09": "bleu",
+  "2026-09-10": "bleu"
+ },
+ "verifie_le": "2026-12-01T00:47:55+01:00"
+}

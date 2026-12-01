@@ -1,0 +1,90 @@
+{
+ "api": "v1",
+ "documentation": "https://jourtempo.fr/api/",
+ "attribution": "Source : EDF, calendrier des jours EJP de la page publique « Option EJP » ; via Jour Tempo (https://jourtempo.fr/api/)",
+ "site": "tempo",
+ "source": "EDF, calendrier des jours EJP de la page publique « Option EJP »",
+ "source_url": "https://particulier.edf.fr/fr/accueil/gestion-contrat/options/ejp.html",
+ "collecte_le": "2026-12-01T00:24:47+01:00",
+ "perime_apres": "2099-01-01T00:00:00+01:00",
+ "en_saison": true,
+ "aujourdhui": {
+  "date": "2026-12-01",
+  "ejp": false,
+  "code": "normal",
+  "libelle": "Jour normal"
+ },
+ "demain": {
+  "date": "2026-12-02",
+  "ejp": null,
+  "code": "non-verifie",
+  "libelle": "Pas encore vérifié"
+ },
+ "saison": {
+  "periode": "2026-2027",
+  "debut": "2026-11-01",
+  "fin": "2027-03-31",
+  "quota": 22,
+  "tombes": 5,
+  "restants": 17,
+  "compteurs": {
+   "ejp": {
+    "quota": 22,
+    "tombes": 5,
+    "restants": 17
+   }
+  }
+ },
+ "jours": {
+  "2026-11-01": {
+   "ejp": false,
+   "verifie_par": "Jour Tempo (contrôle manuel)",
+   "verifie_le": "2026-11-03T20:26:16+01:00"
+  },
+  "2026-11-02": {
+   "ejp": false,
+   "verifie_par": "Jour Tempo (contrôle manuel)",
+   "verifie_le": "2026-11-03T20:26:16+01:00"
+  },
+  "2026-11-03": {
+   "ejp": false,
+   "verifie_par": "Jour Tempo (contrôle manuel)",
+   "verifie_le": "2026-11-03T20:26:16+01:00"
+  },
+  "2026-11-04": {
+   "ejp": false,
+   "verifie_par": "Jour Tempo (contrôle manuel)",
+   "verifie_le": "2026-11-03T20:26:17+01:00"
+  },
+  "2026-11-05": {
+   "ejp": false,
+   "verifie_par": "EDF (calendrier en ligne)",
+   "verifie_le": "2026-11-04T18:00:42+01:00"
+  },
+  "2026-11-06": {
+   "ejp": true,
+   "verifie_par": "EDF (calendrier en ligne)",
+   "verifie_le": "2026-11-05T14:30:28+01:00"
+  },
+  "2026-11-07": {
+   "ejp": false,
+   "verifie_par": "EDF (calendrier en ligne)",
+   "verifie_le": "2026-11-06T15:00:45+01:00"
+  },
+  "2026-11-08": {
+   "ejp": false,
+   "verifie_par": "EDF (calendrier en ligne)",
+   "verifie_le": "2026-11-07T15:00:21+01:00"
+  },
+  "2026-11-09": {
+   "ejp": true,
+   "verifie_par": "EDF (calendrier en ligne)",
+   "verifie_le": "2026-11-08T13:13:40+01:00"
+  },
+  "2026-11-10": {
+   "ejp": true,
+   "verifie_par": "EDF (calendrier en ligne)",
+   "verifie_le": "2026-11-09T13:13:15+01:00"
+  }
+ }
+}
